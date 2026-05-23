@@ -1,4 +1,8 @@
-node_modles/
+node_modules/
 .env
 .DS_Store
-.log
+*.log
+dist/
+build/
+.Vscode/
+/EOF
